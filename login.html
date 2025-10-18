@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Đăng nhập</title>
+  <link rel="stylesheet" href="assets/css/style.css?v=2">
+</head>
+<body class="center">
+  <div class="card">
+    <h1>Đăng nhập</h1>
+    <form id="loginForm">
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="admin@example.com" required />
+
+      <label for="password">Mật khẩu</label>
+      <input id="password" type="password" placeholder="123456" required />
+
+      <button type="submit" class="btn">Đăng nhập</button>
+      <div id="error" class="error" style="display:none;"></div>
+      <div class="hint">Demo: <b>admin@example.com</b> / <b>123456</b></div>
+    </form>
+  </div>
+
+  <script src="assets/js/login.js?v=2"></script>
+</body>
+</html>

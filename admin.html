@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quản trị người dùng</title>
+  <link rel="stylesheet" href="assets/css/style.css?v=2">
+</head>
+<body>
+  <header class="page-header">
+    <h1>Trang quản trị người dùng</h1>
+    <div style="display:flex; gap:8px;">
+      <button class="btn secondary" id="resetBtn">Reset dữ liệu demo</button>
+      <button class="btn secondary" id="logoutBtn">Đăng xuất</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2 class="h2">Thêm / Sửa người dùng</h2>
+      <form id="userForm">
+        <div class="row">
+          <div>
+            <label for="name">Họ tên</label>
+            <input id="name" type="text" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" type="email" required />
+          </div>
+          <div>
+            <label for="role">Vai trò</label>
+            <select id="role">
+              <option>User</option>
+              <option>Admin</option>
+            </select>
+          </div>
+        </div>
+        <div class="mt-12">
+          <button class="btn" type="submit" id="saveBtn">Lưu</button>
+          <button class="btn secondary" type="button" id="cancelEdit" style="display:none;">Hủy sửa</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2 class="h2">Danh sách người dùng</h2>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Họ tên</th>
+            <th>Email</th>
+            <th>Vai trò</th>
+            <th>Hành động</th>
+          </tr>
+        </thead>
+        <tbody id="userTableBody"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="assets/js/admin.js?v=2"></script>
+</body>
+</html>
